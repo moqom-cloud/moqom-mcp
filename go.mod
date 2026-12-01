@@ -6,7 +6,7 @@ replace github.com/moqom-cloud/moqom-go => ../moqom-go
 
 require (
 	github.com/google/jsonschema-go v0.4.3
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/moqom-cloud/moqom-go v0.0.0-00010101000000-000000000000
 	golang.org/x/net v0.59.0
 )
